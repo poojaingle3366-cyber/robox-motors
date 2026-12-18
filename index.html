@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="DC motor catalog for Robox-type industrial machines">
+  <title>Robox Motors | Industrial DC Motor Catalog</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="nav-wrap">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#"><span class="brand-mark">R</span><span>ROBOX <b>MOTORS</b></span></a>
+      <div class="nav-links">
+        <a href="#catalog">Catalog</a>
+        <a href="#compare">Compare</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <a class="button button-small" href="#catalog">Explore motors</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-grid container">
+        <div class="hero-copy">
+          <p class="eyebrow">INDUSTRIAL DRIVE SOLUTIONS</p>
+          <h1>Powering Robox-class<br><span>machines.</span></h1>
+          <p class="hero-text">Compare DC motor types, torque, voltage and indicative pricing for conveyor, automation and material-handling applications.</p>
+          <div class="hero-actions">
+            <a class="button" href="#catalog">View catalog <span>→</span></a>
+            <a class="text-link" href="#compare">Compare specifications</a>
+          </div>
+          <div class="hero-stats">
+            <div><strong>6</strong><span>Motor types</span></div>
+            <div><strong>12–72V</strong><span>Voltage range</span></div>
+            <div><strong>₹150+</strong><span>Starting range</span></div>
+          </div>
+        </div>
+        <div class="hero-visual" aria-label="Industrial motor illustration">
+          <div class="blueprint-grid"></div>
+          <div class="motor-art">
+            <div class="motor-back"></div>
+            <div class="motor-body"><i></i><i></i><i></i></div>
+            <div class="motor-shaft"></div>
+            <div class="motor-shadow"></div>
+          </div>
+          <div class="spec-card"><span>REPRESENTATIVE</span><strong>DC DRIVE</strong><small>24V / Gear reduction</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="catalog container" id="catalog">
+      <div class="section-heading">
+        <div><p class="eyebrow">PRODUCT RANGE</p><h2>Choose the right drive</h2></div>
+        <div class="filters" aria-label="Filter motors">
+          <button class="filter active" data-filter="all">All</button>
+          <button class="filter" data-filter="geared">Geared</button>
+          <button class="filter" data-filter="bldc">BLDC</button>
+          <button class="filter" data-filter="servo">Servo</button>
+        </div>
+      </div>
+      <div class="product-grid" id="productGrid">
+        <article class="product-card" data-category="geared">
+          <div class="product-image image-orange"><div class="motor-mini small"><span></span><i></i></div><b>POPULAR</b></div>
+          <div class="product-body"><p>COMPACT DRIVE</p><h3>12V BO Geared Motor</h3><dl><div><dt>Speed</dt><dd>100–300 RPM</dd></div><div><dt>Torque</dt><dd>1–5 kg-cm</dd></div><div><dt>Application</dt><dd>Light automation</dd></div></dl><div class="price-row"><div><small>Indicative price</small><strong>₹150–₹450</strong></div><button class="icon-button" aria-label="View 12V BO geared motor">→</button></div></div>
+        </article>
+        <article class="product-card" data-category="geared">
+          <div class="product-image image-silver"><div class="motor-mini"><span></span><i></i></div></div>
+          <div class="product-body"><p>MEDIUM DUTY</p><h3>12V/24V Brushed Geared</h3><dl><div><dt>Speed</dt><dd>60–300 RPM</dd></div><div><dt>Torque</dt><dd>10–30 kg-cm</dd></div><div><dt>Application</dt><dd>Conveyors</dd></div></dl><div class="price-row"><div><small>Indicative price</small><strong>₹800–₹2,500</strong></div><button class="icon-button" aria-label="View brushed geared motor">→</button></div></div>
+        </article>
+        <article class="product-card" data-category="geared">
+          <div class="product-image image-blue"><div class="planetary"><span></span><i></i><b></b></div></div>
+          <div class="product-body"><p>PLANETARY DRIVE</p><h3>24V Planetary Geared</h3><dl><div><dt>Power</dt><dd>100–500 W</dd></div><div><dt>Torque</dt><dd>20–150 kg-cm</dd></div><div><dt>Application</dt><dd>Heavy automation</dd></div></dl><div class="price-row"><div><small>Indicative price</small><strong>₹3,000–₹8,000</strong></div><button class="icon-button" aria-label="View planetary geared motor">→</button></div></div>
+        </article>
+        <article class="product-card" data-category="geared">
+          <div class="product-image image-dark"><div class="dc-cylinder"><span></span><i></i></div></div>
+          <div class="product-body"><p>HIGH POWER</p><h3>24V/36V Brushed DC</h3><dl><div><dt>Power</dt><dd>250–750 W</dd></div><div><dt>Torque</dt><dd>30–100 Nm</dd></div><div><dt>Application</dt><dd>Robotics / traction</dd></div></dl><div class="price-row"><div><small>Indicative price</small><strong>₹4,000–₹12,000</strong></div><button class="icon-button" aria-label="View brushed DC motor">→</button></div></div>
+        </article>
+        <article class="product-card" data-category="bldc">
+          <div class="product-image image-green"><div class="bldc"><span></span><i></i><b></b></div></div>
+          <div class="product-body"><p>HIGH EFFICIENCY</p><h3>24V BLDC with Controller</h3><dl><div><dt>Power</dt><dd>300–1,000 W</dd></div><div><dt>Control</dt><dd>Speed / direction</dd></div><div><dt>Application</dt><dd>Pumps / conveyors</dd></div></dl><div class="price-row"><div><small>Indicative price</small><strong>₹6,000–₹15,000</strong></div><button class="icon-button" aria-label="View BLDC motor">→</button></div></div>
+        </article>
+        <article class="product-card" data-category="servo">
+          <div class="product-image image-red"><div class="servo"><span></span><i></i></div></div>
+          <div class="product-body"><p>POSITION CONTROL</p><h3>Servo DC Motor</h3><dl><div><dt>Power</dt><dd>50–750 W</dd></div><div><dt>Feedback</dt><dd>Encoder</dd></div><div><dt>Application</dt><dd>Precision positioning</dd></div></dl><div class="price-row"><div><small>Indicative price</small><strong>₹5,000–₹25,000</strong></div><button class="icon-button" aria-label="View servo motor">→</button></div></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="compare-wrap" id="compare">
+      <div class="container">
+        <div class="section-heading"><div><p class="eyebrow">QUICK SELECTION</p><h2>Compare applications</h2></div></div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Use case</th><th>Recommended</th><th>Typical voltage</th><th>Typical torque</th></tr></thead>
+            <tbody>
+              <tr><td>Small robotic modules</td><td>BO geared motor</td><td>12V</td><td>1–5 kg-cm</td></tr>
+              <tr><td>Conveyor movement</td><td>Brushed geared motor</td><td>12–24V</td><td>10–30 kg-cm</td></tr>
+              <tr><td>Heavy lifting</td><td>Planetary geared motor</td><td>24V</td><td>20–150 kg-cm</td></tr>
+              <tr><td>Precision positioning</td><td>Servo DC motor</td><td>24–48V</td><td>Application rated</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact container" id="contact">
+      <div><p class="eyebrow">NEED A SPECIFIC DRIVE?</p><h2>Match a motor to your machine.</h2></div>
+      <a class="button button-light" href="mailto:hello@example.com">Request specifications <span>→</span></a>
+    </section>
+  </main>
+
+  <footer><div class="container footer-row"><span>© 2026 Robox Motors Catalog</span><span>Representative catalog · Prices exclude GST</span></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
